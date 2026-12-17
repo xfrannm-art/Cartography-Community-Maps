@@ -4,25 +4,6 @@
   "gallery_archive": "community-gallery.zip",
   "maps": [
     {
-      "archive": "Cartography.Minivoid.zip",
-      "mod_name": "Cartography.Minivoid",
-      "map_name": "mp_minivoid",
-      "display_name": "minivoid",
-      "author": "Cartography Community",
-      "created_at": "2026-11-28T18:01:16-03:00",
-      "description": "minivoid, a Minecraft world ported for Northstar.",
-      "modes": [
-        "lts"
-      ],
-      "thumbnail_image": "thumbnail/loadscreen.png",
-      "gallery_images": [
-        "gallery_1.jpg",
-        "gallery_2.jpg",
-        "gallery_3.jpg",
-        "gallery_4.jpg"
-      ]
-    },
-    {
       "archive": "Cartography.PuebloV2.zip",
       "mod_name": "Cartography.PuebloV2",
       "map_name": "mp_pueblo_v2",
