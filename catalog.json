@@ -281,47 +281,6 @@
       ]
     },
     {
-      "archive": "MRVN.MinecraftPuebloV3.zip",
-      "mod_name": "MRVN.MinecraftPuebloV3",
-      "map_name": "mp_pueblo_v3",
-      "display_name": "pueblo v3",
-      "author": "Cartography Community",
-      "created_at": "2026-11-26T20:34:59-03:00",
-      "description": "pueblo v3, a Minecraft world ported for Northstar.",
-      "modes": [
-        "attdm",
-        "cp",
-        "kr",
-        "ctf",
-        "ctf_comp",
-        "fra",
-        "ffa",
-        "gg",
-        "holopilot_lf",
-        "inf",
-        "lts",
-        "speedball",
-        "mfd",
-        "chamber",
-        "ps",
-        "rocket_lf",
-        "tdm",
-        "sns",
-        "ttdm",
-        "tffa",
-        "tt",
-        "turbo_lts",
-        "turbo_ttdm"
-      ],
-      "thumbnail_image": "thumbnail/loadscreen.png",
-      "gallery_images": [
-        "gallery_1.jpg",
-        "gallery_2.jpg",
-        "gallery_3.jpg",
-        "gallery_4.jpg"
-      ]
-    },
-    {
       "archive": "Cartography.TestMapaTitanfall2.zip",
       "mod_name": "Cartography.TestMapaTitanfall2",
       "map_name": "mp_test_mapa",
