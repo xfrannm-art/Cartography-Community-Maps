@@ -2,52 +2,5 @@
   "schema_version": 1,
   "release_tag": "community-v1",
   "gallery_archive": "community-gallery.zip",
-  "maps": [
-    {
-      "archive": "Cartography.TestMapaTitanfall2.zip",
-      "mod_name": "Cartography.TestMapaTitanfall2",
-      "map_name": "mp_test_mapa",
-      "display_name": "Test Mapa Titanfall 2",
-      "author": "Cartography Community",
-      "created_at": "2026-11-28T14:23:38-03:00",
-      "description": "Test Mapa Titanfall 2, a Minecraft world ported for Northstar.",
-      "modes": [
-        "alts",
-        "attdm",
-        "cp",
-        "kr",
-        "ctf",
-        "arena",
-        "ctf_comp",
-        "fra",
-        "ffa",
-        "gg",
-        "hs",
-        "holopilot_lf",
-        "inf",
-        "lts",
-        "speedball",
-        "mfd",
-        "chamber",
-        "ps",
-        "rocket_lf",
-        "sbox",
-        "tdm",
-        "sns",
-        "hidden",
-        "ttdm",
-        "tffa",
-        "tt",
-        "turbo_lts",
-        "turbo_ttdm"
-      ],
-      "thumbnail_image": "thumbnail/loadscreen.png",
-      "gallery_images": [
-        "gallery_1.jpg",
-        "gallery_2.jpg",
-        "gallery_3.jpg",
-        "gallery_4.jpg"
-      ]
-    }
-  ]
+  "maps": []
 }
