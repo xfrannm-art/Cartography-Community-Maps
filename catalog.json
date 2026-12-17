@@ -4,47 +4,6 @@
   "gallery_archive": "community-gallery.zip",
   "maps": [
     {
-      "archive": "MRVN.MinecraftLaguna.zip",
-      "mod_name": "MRVN.MinecraftLaguna",
-      "map_name": "mp_laguna",
-      "display_name": "Laguna",
-      "author": "Cartography Community",
-      "created_at": "2026-11-25T16:45:55-03:00",
-      "description": "Laguna, a Minecraft world ported for Northstar.",
-      "modes": [
-        "attdm",
-        "cp",
-        "kr",
-        "ctf",
-        "ctf_comp",
-        "fra",
-        "ffa",
-        "gg",
-        "holopilot_lf",
-        "inf",
-        "lts",
-        "speedball",
-        "mfd",
-        "chamber",
-        "ps",
-        "rocket_lf",
-        "tdm",
-        "sns",
-        "ttdm",
-        "tffa",
-        "tt",
-        "turbo_lts",
-        "turbo_ttdm"
-      ],
-      "thumbnail_image": "thumbnail/loadscreen.png",
-      "gallery_images": [
-        "gallery_1.jpg",
-        "gallery_2.jpg",
-        "gallery_3.jpg",
-        "gallery_4.jpg"
-      ]
-    },
-    {
       "archive": "MRVN.MinecraftLechugan.zip",
       "mod_name": "MRVN.MinecraftLechugan",
       "map_name": "mp_lechugan",
