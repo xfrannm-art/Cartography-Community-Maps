@@ -1,6 +1,59 @@
 {
   "schema_version": 1,
   "release_tag": "community-v1",
-  "gallery_archive": "community-gallery.zip",
-  "maps": []
+  "gallery_archive": "community-gallery-0ac8786d.zip",
+  "maps": [
+    {
+      "mod_name": "Cartography.NeonReclamationV3",
+      "map_name": "mp_neon",
+      "display_name": "Neon Reclamation v3",
+      "author": "Cartography Community",
+      "created_at": "2026-12-19T15:55:12-03:00",
+      "description": "Una ciudad abandonada que empezó a ser lentamente consumida por la naturaleza.",
+      "modes": [
+        "tdm",
+        "ps",
+        "speedball",
+        "mfd",
+        "ffa",
+        "lts",
+        "ttdm",
+        "ctf",
+        "cp",
+        "aitdm",
+        "at",
+        "gg",
+        "chamber",
+        "sns",
+        "tt",
+        "inf",
+        "kr",
+        "ctf_comp",
+        "fra",
+        "attdm",
+        "turbo_ttdm",
+        "rocket_lf",
+        "holopilot_lf",
+        "tffa",
+        "alts",
+        "turbo_lts",
+        "fd_easy",
+        "fd_normal",
+        "fd_hard",
+        "fd_master",
+        "fd_insane",
+        "arena",
+        "hs",
+        "sbox",
+        "hidden"
+      ],
+      "thumbnail_image": "thumbnail/loadscreen.png",
+      "gallery_images": [
+        "gallery_1.png",
+        "gallery_2.png",
+        "gallery_3.png"
+      ],
+      "archive": "Cartography.NeonReclamationV3.zip"
+    }
+  ]
 }
