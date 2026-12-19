@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "release_tag": "community-v1",
-  "gallery_archive": "community-gallery-0ac8786d.zip",
+  "gallery_archive": "community-gallery-2b51b665.zip",
   "maps": [
     {
       "mod_name": "Cartography.NeonReclamationV3",
@@ -54,6 +54,57 @@
         "gallery_3.png"
       ],
       "archive": "Cartography.NeonReclamationV3.zip"
+    },
+    {
+      "mod_name": "Cartography.FabicciV1",
+      "map_name": "mp_fabicci_v1",
+      "display_name": "Fabicci v1",
+      "author": "Cartography Community",
+      "created_at": "2026-12-19T17:06:13-03:00",
+      "description": "En un ecosistema de jungla yace un pequeño pueblo abandonado y numerosas estructuras en pésimas condiciones.",
+      "modes": [
+        "tdm",
+        "ps",
+        "speedball",
+        "mfd",
+        "ffa",
+        "lts",
+        "ttdm",
+        "ctf",
+        "cp",
+        "aitdm",
+        "at",
+        "gg",
+        "chamber",
+        "sns",
+        "tt",
+        "inf",
+        "kr",
+        "ctf_comp",
+        "fra",
+        "attdm",
+        "turbo_ttdm",
+        "rocket_lf",
+        "holopilot_lf",
+        "tffa",
+        "alts",
+        "turbo_lts",
+        "fd_easy",
+        "fd_normal",
+        "fd_hard",
+        "fd_master",
+        "fd_insane",
+        "arena",
+        "hs",
+        "sbox",
+        "hidden"
+      ],
+      "thumbnail_image": "thumbnail/loadscreen.png",
+      "gallery_images": [
+        "gallery_1.png",
+        "gallery_2.png"
+      ],
+      "archive": "Cartography.FabicciV1.zip"
     }
   ]
 }
