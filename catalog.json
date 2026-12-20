@@ -106,7 +106,11 @@
         "gallery_2.png"
       ],
       "archive": "Cartography.FabicciV1.zip",
-      "active": true
+      "active": true,
+      "tags": [
+        "Competitivo",
+        "Premium"
+      ]
     },
     {
       "mod_name": "Cartography.1VerdantRuinsRootfall",
