@@ -54,7 +54,10 @@
         "gallery_3.png"
       ],
       "archive": "Cartography.NeonReclamationV3.zip",
-      "active": true
+      "active": true,
+      "tags": [
+        "Competitivo"
+      ]
     },
     {
       "mod_name": "Cartography.FabicciV1",
