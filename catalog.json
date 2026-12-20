@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "release_tag": "community-v1",
-  "gallery_archive": "community-gallery-2b51b665.zip",
+  "gallery_archive": "community-gallery-ace81d11.zip",
   "maps": [
     {
       "mod_name": "Cartography.NeonReclamationV3",
@@ -53,7 +53,8 @@
         "gallery_2.png",
         "gallery_3.png"
       ],
-      "archive": "Cartography.NeonReclamationV3.zip"
+      "archive": "Cartography.NeonReclamationV3.zip",
+      "active": true
     },
     {
       "mod_name": "Cartography.FabicciV1",
@@ -104,7 +105,52 @@
         "gallery_1.png",
         "gallery_2.png"
       ],
-      "archive": "Cartography.FabicciV1.zip"
+      "archive": "Cartography.FabicciV1.zip",
+      "active": true
+    },
+    {
+      "mod_name": "Cartography.1VerdantRuinsRootfall",
+      "map_name": "mp_1_verdant",
+      "display_name": "Verdant Ruins",
+      "author": "treds",
+      "created_at": "2026-12-20T04:47:06Z",
+      "description": "asdasdasd",
+      "modes": [
+        "alts",
+        "attdm",
+        "cp",
+        "kr",
+        "ctf",
+        "arena",
+        "ctf_comp",
+        "fra",
+        "ffa",
+        "gg",
+        "hs",
+        "holopilot_lf",
+        "inf",
+        "lts",
+        "speedball",
+        "mfd",
+        "chamber",
+        "ps",
+        "rocket_lf",
+        "sbox",
+        "tdm",
+        "sns",
+        "hidden",
+        "ttdm",
+        "tffa",
+        "tt",
+        "turbo_lts",
+        "turbo_ttdm"
+      ],
+      "active": false,
+      "archive": "Cartography.1VerdantRuinsRootfall.zip",
+      "thumbnail_image": "thumbnail/loadscreen.png",
+      "gallery_images": [
+        "gallery_1.png"
+      ]
     }
   ]
 }
